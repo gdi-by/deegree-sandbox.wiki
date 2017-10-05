@@ -1,6 +1,6 @@
-# deegree Links
+# deegree Entwicklungsversionen
 
-## LGB 
+## LGB (BB)
 
 Sourcen https://github.com/lat-lon/deegree3/tree/lgbinspire
 
